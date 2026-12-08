@@ -75,23 +75,6 @@ Open `Superstore_EDA.ipynb`, set `DATA_PATH` if required, and run all cells from
 - Business summary and executive findings
 - Interactive charts and aggregation tables
 
-## LinkedIn Project Walkthrough
-
-Share a LinkedIn project post with:
-
-- A screenshot of the executive charts or notebook findings
-- A short summary of the business insights
-- Technologies used: Python, Pandas, NumPy, Plotly, Jupyter Notebook
-- The public repository link
-- The tag: `@Datheon`
-
-Example post text:
-
-```text
-Completed Task 1 of the Datheon Data Analytics & Power BI Internship.
-
-Built an end-to-end Superstore sales EDA covering data cleaning, missing-value profiling, customer purchase volume, monthly seasonality, category profitability, region-segment performance, and discount sensitivity.
-
 Key finding: higher discount levels are associated with weaker profitability, while Technology leads category profitability.
 
 Repository: https://github.com/mohammedadnan99660/Datheon_Task1_Superstore_EDA
